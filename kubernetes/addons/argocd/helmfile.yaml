@@ -10,7 +10,7 @@ releases:
   - name: argocd
     namespace: argocd
     chart: argo/argo-cd
-    version: ~10.10.0
+    version: ~10.20.0
     installed: true
     labels:
       tier: deploy
@@ -28,7 +28,7 @@ releases:
   - name: argo-rollouts
     namespace: argo-rollouts
     chart: argo/argo-rollouts
-    version: ~2.43.0
+    version: ~2.44.0
     installed: true
     labels:
       tier: rollouts
